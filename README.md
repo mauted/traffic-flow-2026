@@ -8,7 +8,7 @@ run traffic simulation/control experiments on top of it.
 
 All implementation lives under `src/traffic_flow/`.
 
-![Boston full-city traffic simulation heatmap](docs/assets/boston_full.gif)
+![Boston full-city traffic simulation heatmap](preview.gif)
 
 Full Boston proper drive network (`~11.5k` nodes, `~26k` edges) with a dense
 vehicle load. Edges are colored green → red by congestion.
