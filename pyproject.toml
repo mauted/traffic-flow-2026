@@ -3,7 +3,7 @@ requires = ["hatchling>=1.26"]
 build-backend = "hatchling.build"
 
 [project]
-name = "traffic-flow-2026"
+name = "traffic-flow"
 version = "0.1.0"
 description = "City-scale traffic network loading and simulation scaffolding."
 readme = "README.md"

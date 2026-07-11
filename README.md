@@ -1,6 +1,6 @@
-# traffic-flow-2026
+# traffic-flow
 
-`traffic-flow-2026` is the 2026 overhaul of
+`traffic-flow` is the 2026 overhaul of
 [`traffic-flow-optimization`](https://github.com/mauted/traffic-flow-optimization),
 the original CS 4100 final project. The new goal is to accept a real place
 query, fetch a real road network, normalize it into a reusable package API, and
@@ -128,5 +128,5 @@ Project context and roadmap: [`HANDOFF.md`](./HANDOFF.md)
 
 ## Remotes
 
-- `origin` -> https://github.com/mauted/traffic-flow-2026
+- `origin` -> https://github.com/mauted/traffic-flow
 - `upstream` -> https://github.com/mauted/traffic-flow-optimization

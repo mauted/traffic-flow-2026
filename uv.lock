@@ -1465,7 +1465,7 @@ wheels = [
 ]
 
 [[package]]
-name = "traffic-flow-2026"
+name = "traffic-flow"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
