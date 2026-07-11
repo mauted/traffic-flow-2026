@@ -1,9 +1,12 @@
 # Handoff: Real Road Network Simulation Overhaul
 
-**Project path:** `/Users/MauricioTedeschi/Documents/Codes/projects/2026/traffic-flow-optimization`  
-**Remote:** https://github.com/mauted/traffic-flow-optimization  
+**Project path:** `/Users/MauricioTedeschi/Documents/Codes/projects/2026/traffic-flow-2026`  
+**Remote (2026 overhaul):** https://github.com/mauted/traffic-flow-2026  
+**Upstream (original CS 4100 project, leave untouched):** https://github.com/mauted/traffic-flow-optimization  
 **Origin:** CS 4100 (AI) Final Project, Fall 2024 (Mauricio Tedeschi & Luisa Li)  
 **2026 goal:** Turn this into a system where a user can type **any city name**, have the app fetch/process that city’s real road network, and run traffic simulation / control experiments on it. A full overhaul is expected and acceptable.
+
+> Note: GitHub does not allow forking your own repo into the same account. This repo is a **derived overhaul repo** created from the original, with `upstream` pointing at the class project.
 
 ---
 
@@ -330,7 +333,7 @@ Do not block the overhaul on home-lab access. Build the API so training jobs are
 
 1. Default `mode` for huge cities: always prefer `auto` downtown clip vs require explicit `full`.
 2. **Backend priority:** custom discrete MVP first (recommended) vs jump straight to SUMO.
-3. **Repo strategy:** overhaul in this repo vs new repo (`traffic-flow-optimization-2` / `roadnet-sim`) with this one archived as legacy.
+3. **Repo strategy:** already decided — work in `mauted/traffic-flow-2026`; keep `mauted/traffic-flow-optimization` as the untouched class-project upstream.
 4. Whether website (`mtedeschi.xyz`) should showcase a GIF/demo once city-name simulation works.
 5. Whether “city” should also accept neighborhoods / landmarks (`"Fenway, Boston"`) — recommended yes, since `osmnx` place queries already support that.
 
@@ -358,9 +361,11 @@ python learning.py          # currently runs control()
 
 ## Status at handoff time
 
-- Repo cloned into the 2026 workspace from GitHub.
-- No real-network work started yet.
-- User explicitly expects a possible **complete overhaul** to support real physical road networks via a proper API.
+- Derived overhaul repo created as `mauted/traffic-flow-2026` from the original class project.
+- Local path: `/Users/MauricioTedeschi/Documents/Codes/projects/2026/traffic-flow-2026`
+- Remotes: `origin` → `traffic-flow-2026`, `upstream` → `traffic-flow-optimization` (do not push overhaul work to upstream).
+- No real-network implementation started yet beyond this handoff.
+- User explicitly expects a possible **complete overhaul** to support real physical road networks via a proper city-name API.
 - Parent handoff notes also live in `/Users/MauricioTedeschi/Documents/Codes/projects/2026/README.md`.
 
 **Next agent: start at Phase 0 → Phase 1 → Phase 2 vertical slice, with `load_city(city_name)` as the flagship API. Do not spend time polishing tabular Q on synthetic graphs unless needed as a regression baseline.**

@@ -1,11 +1,8 @@
-# traffic-flow-optimization
+# traffic-flow-2026
 
-CS 4100 (AI) Final Project, Fall 2024  
-Mauricio Tedeschi & Luisa Li
+2026 overhaul of [traffic-flow-optimization](https://github.com/mauted/traffic-flow-optimization) (CS 4100 AI final project, Fall 2024).
 
-## 2026 revisit
-
-This repo is being overhauled so you can pass **any city name**, process that city’s real OSM road network, and simulate traffic on it.
+Goal: pass **any city name**, process that city’s real OSM road network, and simulate traffic on it.
 
 **Start here for the next agent:** [HANDOFF.md](./HANDOFF.md)
 
@@ -15,3 +12,8 @@ Target UX:
 network = load_city("Boston, Massachusetts, USA")
 sim = build_simulator(network)
 ```
+
+## Remotes
+
+- `origin` → https://github.com/mauted/traffic-flow-2026 (this overhaul)
+- `upstream` → https://github.com/mauted/traffic-flow-optimization (original class project; leave untouched)
