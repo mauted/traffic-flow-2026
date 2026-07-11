@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "traffic-flow-2026"
+version = "0.1.0"
+description = "City-scale traffic network loading and simulation scaffolding."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "gymnasium>=1.0",
+  "matplotlib>=3.9",
+  "networkx>=3.3",
+  "numpy>=2.0",
+  "osmnx>=2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3"]
+rl = ["stable-baselines3>=2.3", "torch>=2.0"]
+
+[project.scripts]
+traffic-flow = "traffic_flow.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/traffic_flow"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

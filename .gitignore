@@ -1,12 +1,10 @@
 __pycache__
 .pytest_cache
 cache
-test/__pycache__
+.cache/
+outputs/
 graphs/
 frames
 .vscode
-episodes
-policy.json
-Q.json
-runs/
-runs_180/
+.venv/
+*.egg-info/
